@@ -11,7 +11,7 @@
 # ============================================================
 
 # 由 .github/workflows/build.yml 每日检测 tailscale/tailscale 最新 release 后自动改写
-ARG TAILSCALE_VERSION=v1.104.7
+ARG TAILSCALE_VERSION=v1.106.4
 
 ARG ALPINE_VERSION=3.22
 ARG GO_IMAGE=golang:1-alpine
